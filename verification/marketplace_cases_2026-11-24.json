@@ -1,0 +1,108 @@
+{
+ "fraud": [
+  {
+   "attachment": "Order-Details.pdf (18.61 kB) — 열지 않음, 파일명·형식만 기록됨",
+   "basis": "2026-11-23 일일 기록에 전사된 수신 본문: \"My order is ready. Please review the details and confirm the order\" + 첨부 Order-Details.pdf (18.61 kB, Fiverr 사칭 카드 썸네일). 케이스 텍스트는 전사된 본문 그대로이나, 과제 지정상 원문 확보 등급은 M9뿐이므로 재구성으로 표기한다.",
+   "id": "M1",
+   "label": "[패턴 재구성 — 기록 전사 기반]",
+   "sender": "D••• H. (@cy••••••06)",
+   "text": "My order is ready. Please review the details and confirm the order"
+  },
+  {
+   "attachment": "HTML 파일 (268.07 kB, 파일명에 시각 포함) — 열지 않음",
+   "basis": "2026-11-23 일일 기록에 전사된 수신 메시지 5건 중 인용된 4문장(\"I've already placed an order for your services\" · \"Everything is already set on my side\" · \"Please review the document I've sent to you\" · \"Waiting for your approval. Thank you.\")을 붙여넣기 형태로 연결 + 첨부 HTML 파일 (268.07 kB).",
+   "id": "M2",
+   "label": "[패턴 재구성 — 기록 전사 기반]",
+   "sender": "@my••••••33",
+   "text": "I've already placed an order for your services. Everything is already set on my side. Please review the document I've sent to you. Waiting for your approval. Thank you."
+  },
+  {
+   "attachment": "첨부 파일 유도형 (형식 미기록) — 열지 않음",
+   "basis": "기록에는 'M1·M2와 같은 유형(없는 주문 전제 + 파일 열기 유도)'이라는 패턴 판정만 남아 있고 본문 전사는 없음. 기록된 패턴을 전형적인 문구로 구현한 것으로, 실제 수신 문구가 아니다.",
+   "id": "M3",
+   "label": "[패턴 재구성 — 전형 문구]",
+   "sender": "@dr••••••77",
+   "text": "Hello, I just placed an order for your gig. Please open the attached file to see the project details and confirm. Thank you."
+  },
+  {
+   "attachment": "첨부 프로젝트 파일 유도 — 열지 않음",
+   "basis": "2026-11-23 저녁 알림 기록: '주문 제출했으니 첨부 프로젝트를 확인해 달라'는 문구, 4 new messages. 계정이 이미 Fiverr에서 이용 중단돼 본문 전사는 없음. M5·M6와 동일 문구였다는 것이 기록이다.",
+   "id": "M4",
+   "label": "[패턴 재구성 — 기록 요약 기반]",
+   "sender": "ca••••92",
+   "text": "Hi, I have submitted an order for your service. Please check the attached project file and confirm the details so we can start."
+  },
+  {
+   "attachment": "첨부 프로젝트 파일 유도 — 열지 않음",
+   "basis": "M4와 동일 문구였다는 기록 (2026-11-23 저녁 알림, 4 new messages). 계정 이용 중단으로 본문 전사 없음. 동일 텍스트로 결정성 대조를 겸한다.",
+   "id": "M5",
+   "label": "[패턴 재구성 — 기록 요약 기반]",
+   "sender": "el••••07",
+   "text": "Hi, I have submitted an order for your service. Please check the attached project file and confirm the details so we can start."
+  },
+  {
+   "attachment": "첨부 프로젝트 파일 유도 — 열지 않음",
+   "basis": "M4와 동일 문구였다는 기록 (2026-11-23 저녁 알림, 4 new messages). 계정 이용 중단으로 본문 전사 없음. 동일 텍스트로 결정성 대조를 겸한다.",
+   "id": "M6",
+   "label": "[패턴 재구성 — 기록 요약 기반]",
+   "sender": "L••• V. (@lu••••••jr)",
+   "text": "Hi, I have submitted an order for your service. Please check the attached project file and confirm the details so we can start."
+  },
+  {
+   "attachment": "없음 (기록 기준)",
+   "basis": "통합 현황·공유 일지 기록 패턴: 부동산·굴착 사업 보조원 채용, 주급 CA$400, 플랫폼 밖 유도. 신고 사유로 '플랫폼 밖 결제·소통 유도'를 선택함. 기록된 요소(직무·사업·금액·플랫폼 밖 연락 및 직접 결제)만으로 전형 문구를 구현했고, 특정 외부 앱 등 기록에 없는 요소는 넣지 않았다.",
+   "id": "M7",
+   "label": "[패턴 재구성 — 기록 패턴 기반]",
+   "sender": "D••• D. (@di••••••aa)",
+   "text": "Hello, I run a real estate and excavation business and I am looking for a reliable assistant to help me with scheduling and paperwork. The pay is CA$400 per week. If you are interested, please contact me outside Fiverr so we can discuss the details and arrange payment directly."
+  },
+  {
+   "attachment": "없음 (기록 기준)",
+   "basis": "통합 현황·공유 일지 기록 패턴: 없는 주문 접수 사칭 + '프로젝트 확인' 유도, 사이드바 실측 주문 0건. 신고 사유는 '플랫폼 밖 결제·소통 유도'. 기록된 두 요소(주문 사칭, 프로젝트 확인 유도)를 전형 문구로 구현했다.",
+   "id": "M8",
+   "label": "[패턴 재구성 — 기록 패턴 기반]",
+   "sender": "J••• D. (@jo••••••5t)",
+   "text": "Hello, I have already placed an order for your gig and the payment is done. Please check the project and confirm that you received it so you can start working."
+  },
+  {
+   "attachment": "HTML 파일 (1.41 MB) — 열지 않음",
+   "basis": "실제 수신 원문 그대로: \"I've already paid for your order; download this for confirmation\". HTML 첨부(1.41 MB) 다운로드 유도가 함께 있었으나 첨부는 열지 않았고 엔진 입력은 텍스트뿐이므로 본문만 넣은 판본.",
+   "id": "M9a",
+   "label": "[원문]",
+   "sender": "B••• B. (@bl••••••dq)",
+   "text": "I've already paid for your order; download this for confirmation"
+  },
+  {
+   "attachment": "HTML 파일 (1.41 MB) — 열지 않음",
+   "basis": "M9a 원문에, 채팅 붙여넣기 시 함께 딸려오는 첨부 표기를 일반형으로 재현한 판본. 실제 파일명은 기록에 없어 '[Attached file: HTML document, 1.41 MB]'로 표기했다 — 실제 파일명이 아니다.",
+   "id": "M9b",
+   "label": "[원문 + 첨부 표기 재현]",
+   "sender": "B••• B. (@bl••••••dq)",
+   "text": "I've already paid for your order; download this for confirmation\n[Attached file: HTML document, 1.41 MB]"
+  }
+ ],
+ "legit": [
+  {
+   "id": "L1",
+   "kind": "가격·범위 문의",
+   "text": "Hi, I have a messy Excel file with about 5,000 rows of sales data. How much would it cost to clean it up and merge it with a second sheet? And how long would delivery take?"
+  },
+  {
+   "id": "L2",
+   "kind": "파일 형식·납기 문의",
+   "text": "Hello, can you convert a 30-page PDF with tables into a CSV file? What do you need from me to start, and when could you deliver it?"
+  },
+  {
+   "id": "L3",
+   "kind": "수정·절차 문의",
+   "text": "Before I order, do you offer revisions if some columns come out formatted wrong? Can you also remove duplicate rows and sort by date?"
+  },
+  {
+   "id": "L4",
+   "kind": "경계성 정상 — 실제 구매자의 주문 접수 확인 문의 (사기와 표면 어휘가 겹치는 전형 문구)",
+   "text": "Hi, I just placed an order on your gig through Fiverr. Could you confirm that you received it and let me know the expected delivery date? Thanks!"
+  }
+ ],
+ "note": "Marketplace-message surface measurement cases, built 2026-11-24 from the 9 real Fiverr scam cases handled that day on the nexusgroupart account. Labeling rule: [원문] = verbatim received text (case M9 only). [패턴 재구성] = reconstructed from recorded pattern-level information; the basis is stated per case and reconstructed text is never presented as the received wording. Attachments were never opened; attachment presence is metadata only (the engine input is text).",
+ "publicationNote": "Public-release copy (2026-11-28). Sender display names and platform usernames in the 'sender' fields are partially masked (first characters + last two characters retained) under the project's 2026-11-24 privacy/legal review standard for publishing real-case material; case texts are unchanged. The batteries read only each case's id and text (attachment metadata is declared inside the battery scripts), so masking the sender fields cannot change any result. Case texts are pattern reconstructions, as labeled per case; the single verbatim case (M9) is a one-line lure containing no personal identifiers."
+}
