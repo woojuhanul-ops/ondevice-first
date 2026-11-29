@@ -701,6 +701,78 @@
      "kind": "phrase",
      "value": "noticed a new device",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "unusual activity",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "unusual activities",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "verify your account",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "verify identity",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "verify now",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "your account has been limited",
+     "weight": 3,
+     "group": "limited"
+    },
+    {
+     "kind": "phrase",
+     "value": "has been limited",
+     "weight": 2,
+     "group": "limited"
+    },
+    {
+     "kind": "phrase",
+     "value": "temporarily locked",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "account will be locked",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "reactivate",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "secure your account",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "suspicious activity",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "access has been restricted",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "reset your password",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -829,6 +901,11 @@
     {
      "kind": "phrase",
      "value": "if this wasn't you",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "password expires",
      "weight": 2
     }
    ],
