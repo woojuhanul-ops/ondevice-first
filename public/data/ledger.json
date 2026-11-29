@@ -462,6 +462,26 @@
      "kind": "structure",
      "value": "link",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "energy subsidy",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "living subsidy",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "student loan forgiveness",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "due to inflation",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -621,6 +641,21 @@
     {
      "kind": "phrase",
      "value": "pay immediately or",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "tax relief in disaster",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "tax refund claim",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "outstanding tax issue",
      "weight": 2
     }
    ],
@@ -2229,6 +2264,11 @@
      "kind": "phrase",
      "value": "social insurance number was found",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "federal payment",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -2338,6 +2378,48 @@
      "kind": "phrase",
      "value": "is unpaid and will double",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "outstanding toll amount",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "unpaid traffic tickets",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "parking penalty charge",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "parking-infraction",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "tollway notice",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "e-tag payment",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "licence plate stickers",
+     "weight": 2,
+     "group": "plate-stickers"
+    },
+    {
+     "kind": "phrase",
+     "value": "license plate stickers",
+     "weight": 2,
+     "group": "plate-stickers"
     }
    ],
    "severity": "medium",
