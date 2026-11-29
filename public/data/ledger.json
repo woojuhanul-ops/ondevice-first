@@ -1188,6 +1188,86 @@
      "kind": "phrase",
      "value": "you won a new",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "free entry",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "ur awarded",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "you are awarded",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "chance to win",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "to claim call",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "speak to a live operator",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "prize guaranteed",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "specially selected",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "identifier code",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "wkly comp",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "unredeemed bonus points",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "awarded with a",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "you are a winner",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "cash await collection",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "bonus caller prize",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "has been awarded",
+     "weight": 2
     }
    ],
    "severity": "medium",
