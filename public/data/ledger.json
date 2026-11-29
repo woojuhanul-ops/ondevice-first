@@ -2034,6 +2034,118 @@
      "value": "is on hold",
      "weight": 2,
      "group": "hold"
+    },
+    {
+     "kind": "phrase",
+     "value": "awaiting delivery",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "parcel has been held",
+     "weight": 2,
+     "group": "held"
+    },
+    {
+     "kind": "phrase",
+     "value": "held at our shipping centre",
+     "weight": 2,
+     "group": "held"
+    },
+    {
+     "kind": "phrase",
+     "value": "customs fee is due",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "track progress",
+     "weight": 2,
+     "group": "track"
+    },
+    {
+     "kind": "phrase",
+     "value": "pending package",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "last chance to pick it up",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "receive your package",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "we attempted to deliver",
+     "weight": 2,
+     "group": "attempted"
+    },
+    {
+     "kind": "phrase",
+     "value": "attempted to deliver your",
+     "weight": 2,
+     "group": "attempted"
+    },
+    {
+     "kind": "phrase",
+     "value": "returned to our depot",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "pay to reschedule",
+     "weight": 3,
+     "group": "reschedule"
+    },
+    {
+     "kind": "phrase",
+     "value": "pay a small fee to reschedule",
+     "weight": 3,
+     "group": "reschedule"
+    },
+    {
+     "kind": "phrase",
+     "value": "parcel is ready for delivery",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "pay the outstanding charge",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "unpaid shipping fee",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "confirm address",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "couldn't be delivered",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "scheduled delivery",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "arriving today",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "your package is pending",
+     "weight": 2
     }
    ],
    "severity": "medium",
