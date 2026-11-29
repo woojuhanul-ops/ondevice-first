@@ -497,6 +497,16 @@
      "kind": "phrase",
      "value": "손실보상금",
      "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "get hold of it here",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "as a compensation",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -946,6 +956,21 @@
      "kind": "phrase",
      "value": "if any dispute",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "cashback is ready",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "you've overpaid",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "process your refund",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -1148,6 +1173,21 @@
      "kind": "structure",
      "value": "link",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "redeem your",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "you have been chosen",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "you won a new",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -1289,6 +1329,16 @@
      "kind": "structure",
      "value": "wallet",
      "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "about to explode in value",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "buy now while the price is still low",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -1989,6 +2039,16 @@
      "kind": "phrase",
      "value": "verify your insurance",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "exposed to covid-19",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "schedule free test",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -2216,6 +2276,31 @@
      "kind": "phrase",
      "value": "your package is pending",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "returned to our local facility",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "is at our warehouse",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "sent back to our handling facility",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "delivery time for your parcel",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "arrival today",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -2254,6 +2339,11 @@
     {
      "kind": "structure",
      "value": "link",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "received an e-transfer",
      "weight": 2
     }
    ],
@@ -2304,6 +2394,11 @@
      "kind": "phrase",
      "value": "federal payment",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "reply with your password",
+     "weight": 3
     }
    ],
    "severity": "high",
@@ -2503,6 +2598,11 @@
     {
      "kind": "structure",
      "value": "link",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "special offer to our loyal customers",
      "weight": 2
     }
    ],
@@ -2873,6 +2973,31 @@
      "kind": "structure",
      "value": "link",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "payment method failed",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "update billing info",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "update your payment details",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "will auto-renew",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "cancel now to avoid charges",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -3206,6 +3331,16 @@
     {
      "kind": "phrase",
      "value": "영상을 전부 공개",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "paid me to kill you",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "i am monitoring you",
      "weight": 2
     }
    ],
