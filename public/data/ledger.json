@@ -773,6 +773,129 @@
      "kind": "phrase",
      "value": "reset your password",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "payee has been added",
+     "weight": 3,
+     "group": "payee-added"
+    },
+    {
+     "kind": "phrase",
+     "value": "added from an unrecognised device",
+     "weight": 2,
+     "group": "payee-added"
+    },
+    {
+     "kind": "phrase",
+     "value": "placed a block on your card",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "if this was not you",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "flagged as fraud",
+     "weight": 3,
+     "group": "flagged"
+    },
+    {
+     "kind": "phrase",
+     "value": "has been flagged",
+     "weight": 2,
+     "group": "flagged"
+    },
+    {
+     "kind": "phrase",
+     "value": "fraudulent attempt",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "did you authorize",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "reply yes or no",
+     "weight": 2,
+     "group": "reply-yn"
+    },
+    {
+     "kind": "phrase",
+     "value": "reply y to confirm",
+     "weight": 2,
+     "group": "reply-yn"
+    },
+    {
+     "kind": "phrase",
+     "value": "fraud alert",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "attempted from a new device",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "payment was attempted",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "do not recognise this transaction",
+     "weight": 3,
+     "group": "recognise-txn"
+    },
+    {
+     "kind": "phrase",
+     "value": "do not recognize this transaction",
+     "weight": 3,
+     "group": "recognise-txn"
+    },
+    {
+     "kind": "phrase",
+     "value": "temporarily deactivated",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "fraudulent payment",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "transaction declined",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "direct debit of",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "if unrecognised",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "was this you",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "new security feature",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "if any dispute",
+     "weight": 2
     }
    ],
    "severity": "high",
