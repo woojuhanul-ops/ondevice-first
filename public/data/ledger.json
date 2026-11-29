@@ -284,6 +284,16 @@
      "kind": "phrase",
      "value": "배송이 중단",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "미수령 택배",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "앱다운 설치",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -462,6 +472,41 @@
      "kind": "structure",
      "value": "link",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "energy subsidy",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "living subsidy",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "student loan forgiveness",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "due to inflation",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "손실보상금",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "get hold of it here",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "as a compensation",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -622,6 +667,21 @@
      "kind": "phrase",
      "value": "pay immediately or",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "tax relief in disaster",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "tax refund claim",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "outstanding tax issue",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -701,6 +761,216 @@
      "kind": "phrase",
      "value": "noticed a new device",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "unusual activity",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "unusual activities",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "verify your account",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "verify identity",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "verify now",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "your account has been limited",
+     "weight": 3,
+     "group": "limited"
+    },
+    {
+     "kind": "phrase",
+     "value": "has been limited",
+     "weight": 2,
+     "group": "limited"
+    },
+    {
+     "kind": "phrase",
+     "value": "temporarily locked",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "account will be locked",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "reactivate",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "secure your account",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "suspicious activity",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "access has been restricted",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "reset your password",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "payee has been added",
+     "weight": 3,
+     "group": "payee-added"
+    },
+    {
+     "kind": "phrase",
+     "value": "added from an unrecognised device",
+     "weight": 2,
+     "group": "payee-added"
+    },
+    {
+     "kind": "phrase",
+     "value": "placed a block on your card",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "if this was not you",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "flagged as fraud",
+     "weight": 3,
+     "group": "flagged"
+    },
+    {
+     "kind": "phrase",
+     "value": "has been flagged",
+     "weight": 2,
+     "group": "flagged"
+    },
+    {
+     "kind": "phrase",
+     "value": "fraudulent attempt",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "did you authorize",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "reply yes or no",
+     "weight": 2,
+     "group": "reply-yn"
+    },
+    {
+     "kind": "phrase",
+     "value": "reply y to confirm",
+     "weight": 2,
+     "group": "reply-yn"
+    },
+    {
+     "kind": "phrase",
+     "value": "fraud alert",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "attempted from a new device",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "payment was attempted",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "do not recognise this transaction",
+     "weight": 3,
+     "group": "recognise-txn"
+    },
+    {
+     "kind": "phrase",
+     "value": "do not recognize this transaction",
+     "weight": 3,
+     "group": "recognise-txn"
+    },
+    {
+     "kind": "phrase",
+     "value": "temporarily deactivated",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "fraudulent payment",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "transaction declined",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "direct debit of",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "if unrecognised",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "was this you",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "new security feature",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "if any dispute",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "cashback is ready",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "you've overpaid",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "process your refund",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -736,6 +1006,21 @@
      "kind": "phrase",
      "value": "bail money",
      "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "it's your grandson",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "got into a car accident",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "need money for the hospital",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -830,6 +1115,11 @@
      "kind": "phrase",
      "value": "if this wasn't you",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "password expires",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -882,6 +1172,21 @@
     {
      "kind": "structure",
      "value": "link",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "redeem your",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "you have been chosen",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "you won a new",
      "weight": 2
     }
    ],
@@ -1024,6 +1329,16 @@
      "kind": "structure",
      "value": "wallet",
      "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "about to explode in value",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "buy now while the price is still low",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -1200,6 +1515,11 @@
      "kind": "phrase",
      "value": "explain later",
      "weight": 1
+    },
+    {
+     "kind": "phrase",
+     "value": "send it back to me",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -1719,6 +2039,16 @@
      "kind": "phrase",
      "value": "verify your insurance",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "exposed to covid-19",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "schedule free test",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -1834,6 +2164,143 @@
      "value": "is on hold",
      "weight": 2,
      "group": "hold"
+    },
+    {
+     "kind": "phrase",
+     "value": "awaiting delivery",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "parcel has been held",
+     "weight": 2,
+     "group": "held"
+    },
+    {
+     "kind": "phrase",
+     "value": "held at our shipping centre",
+     "weight": 2,
+     "group": "held"
+    },
+    {
+     "kind": "phrase",
+     "value": "customs fee is due",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "track progress",
+     "weight": 2,
+     "group": "track"
+    },
+    {
+     "kind": "phrase",
+     "value": "pending package",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "last chance to pick it up",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "receive your package",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "we attempted to deliver",
+     "weight": 2,
+     "group": "attempted"
+    },
+    {
+     "kind": "phrase",
+     "value": "attempted to deliver your",
+     "weight": 2,
+     "group": "attempted"
+    },
+    {
+     "kind": "phrase",
+     "value": "returned to our depot",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "pay to reschedule",
+     "weight": 3,
+     "group": "reschedule"
+    },
+    {
+     "kind": "phrase",
+     "value": "pay a small fee to reschedule",
+     "weight": 3,
+     "group": "reschedule"
+    },
+    {
+     "kind": "phrase",
+     "value": "parcel is ready for delivery",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "pay the outstanding charge",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "unpaid shipping fee",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "confirm address",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "couldn't be delivered",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "scheduled delivery",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "arriving today",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "your package is pending",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "returned to our local facility",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "is at our warehouse",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "sent back to our handling facility",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "delivery time for your parcel",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "arrival today",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -1872,6 +2339,11 @@
     {
      "kind": "structure",
      "value": "link",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "received an e-transfer",
      "weight": 2
     }
    ],
@@ -1917,6 +2389,16 @@
      "kind": "phrase",
      "value": "social insurance number was found",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "federal payment",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "reply with your password",
+     "weight": 3
     }
    ],
    "severity": "high",
@@ -2026,6 +2508,48 @@
      "kind": "phrase",
      "value": "is unpaid and will double",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "outstanding toll amount",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "unpaid traffic tickets",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "parking penalty charge",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "parking-infraction",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "tollway notice",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "e-tag payment",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "licence plate stickers",
+     "weight": 2,
+     "group": "plate-stickers"
+    },
+    {
+     "kind": "phrase",
+     "value": "license plate stickers",
+     "weight": 2,
+     "group": "plate-stickers"
     }
    ],
    "severity": "medium",
@@ -2074,6 +2598,11 @@
     {
      "kind": "structure",
      "value": "link",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "special offer to our loyal customers",
      "weight": 2
     }
    ],
@@ -2128,6 +2657,16 @@
     {
      "kind": "phrase",
      "value": "wired for a flight home",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "lost my phone",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "urgently need to pay a bill",
      "weight": 2
     }
    ],
@@ -2329,6 +2868,11 @@
      "kind": "phrase",
      "value": "book the flight",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "wrong number",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -2381,6 +2925,16 @@
      "kind": "phrase",
      "value": "signup bonus",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "remote task role",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "rating hotels",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -2418,6 +2972,31 @@
     {
      "kind": "structure",
      "value": "link",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "payment method failed",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "update billing info",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "update your payment details",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "will auto-renew",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "cancel now to avoid charges",
      "weight": 2
     }
    ],
@@ -2674,6 +3253,16 @@
      "kind": "phrase",
      "value": "무통장 입금만",
      "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "모바일 상품권",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "할인쿠폰 지급",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -2742,6 +3331,16 @@
     {
      "kind": "phrase",
      "value": "영상을 전부 공개",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "paid me to kill you",
+     "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "i am monitoring you",
      "weight": 2
     }
    ],
@@ -3273,6 +3872,16 @@
    "kind": "structure",
    "value": "link",
    "weight": 2
+  },
+  {
+   "kind": "phrase",
+   "value": "someone else's card",
+   "weight": 3
+  },
+  {
+   "kind": "phrase",
+   "value": "support connecting",
+   "weight": 2
   }
  ],
  "severity": "high",
@@ -3624,6 +4233,21 @@
   {
    "kind": "structure",
    "value": "phone",
+   "weight": 2
+  },
+  {
+   "kind": "phrase",
+   "value": "earn daily income",
+   "weight": 2
+  },
+  {
+   "kind": "phrase",
+   "value": "part-time employee job",
+   "weight": 2
+  },
+  {
+   "kind": "phrase",
+   "value": "hourly salary of",
    "weight": 2
   }
  ],

@@ -231,3 +231,25 @@ textarea:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3
   font-size: 14px; font-weight: 600; text-decoration: none;
 }
 .home-link:hover, .home-link:focus-visible { border-color: var(--accent-strong); color: var(--accent-strong); }
+
+/* --- Narrow-screen overlap supplement (2026-11-28, CSS only) ---
+   Measured at 390px with the marketplace details open: .opt-row had no
+   rule anywhere, so the three option labels flowed inline and the
+   Attachment <select> box overlapped the next label's line box by 17px.
+   Make each option a stacked block row with full-width controls. */
+.opt-row { display: block; margin-top: 0.6rem; line-height: 1.5; }
+.opt-row select,
+.opt-row input[type="text"] {
+  display: block; width: 100%; margin-top: 0.3rem;
+  font: inherit; font-size: 1rem; min-height: 44px;
+  padding: 0.45rem 0.6rem; border-radius: 0.5rem;
+  border: 1px solid var(--line); background: var(--panel-2); color: var(--text);
+}
+.opt-row input[type="checkbox"] {
+  width: 1.1rem; height: 1.1rem; vertical-align: -0.15rem; margin-right: 0.4rem;
+}
+/* Named-junction guard (design review 2026-11-24: the "Check this text"
+   button overlapped the "2 · What stays on this device" heading in the old
+   layout). The current structure already separates them by 24px; keep that
+   separation explicit so it cannot silently regress. */
+.scenario-row + h2 { margin-top: 1.5rem; }

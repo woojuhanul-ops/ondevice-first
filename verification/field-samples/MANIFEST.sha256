@@ -1,0 +1,13 @@
+b981469345bfe58fb251aa5f9e40fa2dda29f97f0a913fac915416f8e1323b1a  ./README.md
+4adc3a55fb3d9d5f35cb1d7077ac88a6c24bbe8a144bf12057680e6df7073687  ./app/public/data/ledger.json
+4bcf75de26ef7c3b48bee95740312d52ab601aa8f89456fa0f364042f1288454  ./app/public/js/config.js
+3dacac6161ebc1cb66425d30058381e9d0fc2af7754c6b5af2ae2d37caa63b75  ./app/public/js/ledger.js
+e24be45ebd381da971d505676d8e2074badee2763f22e5528b36315fea8020d8  ./app/public/js/pii-mask.js
+531fb7074c7f559ceabce75d229aa6c12b2cd8be8ba1c1bf95e20544f665aa0b  ./app/public/js/shield.js
+c0f167636cdb6d5b86f02cc40e6dcb656abea188def92a14cd9fc735aa1c6e71  ./expected_results.json
+752405cffcf414ad12254d015a6b94c6daa16f900d98084ae440b539aa58b8d7  ./field_corpus_round1_2026-11-28.json
+91d3238c99295ec639f53f3541d027da04797c4425242e7040722d02c9fe603f  ./field_corpus_round2_2026-11-28.json
+8fab6893afe9a94e492af64496ab3f9e33ea65101c5a6b68cc45cd1228581b04  ./field_r1_results_2026-11-28.json
+e983b7e06d99f835d627cc73a424deb3f44952058984a5d037fa6d890d6494e4  ./run.mjs
+f0454b23944057a8672abbcba2783c3fa157e549a6a866cf6ef59e9cbce84aca  ./tests/battery_field_r1.mjs
+2b9f2463a061a9922cc20856f2757d29dc137e5342fa20406179aa30eb41d073  ./tests/battery_field_r2.mjs
