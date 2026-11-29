@@ -284,6 +284,16 @@
      "kind": "phrase",
      "value": "배송이 중단",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "미수령 택배",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "앱다운 설치",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -482,6 +492,11 @@
      "kind": "phrase",
      "value": "due to inflation",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "손실보상금",
+     "weight": 3
     }
    ],
    "severity": "medium",
@@ -966,6 +981,21 @@
      "kind": "phrase",
      "value": "bail money",
      "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "it's your grandson",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "got into a car accident",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "need money for the hospital",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -1435,6 +1465,11 @@
      "kind": "phrase",
      "value": "explain later",
      "weight": 1
+    },
+    {
+     "kind": "phrase",
+     "value": "send it back to me",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -2523,6 +2558,16 @@
      "kind": "phrase",
      "value": "wired for a flight home",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "lost my phone",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "urgently need to pay a bill",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -2723,6 +2768,11 @@
      "kind": "phrase",
      "value": "book the flight",
      "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "wrong number",
+     "weight": 2
     }
    ],
    "severity": "high",
@@ -2774,6 +2824,16 @@
     {
      "kind": "phrase",
      "value": "signup bonus",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "remote task role",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "rating hotels",
      "weight": 2
     }
    ],
@@ -3068,6 +3128,16 @@
      "kind": "phrase",
      "value": "무통장 입금만",
      "weight": 3
+    },
+    {
+     "kind": "phrase",
+     "value": "모바일 상품권",
+     "weight": 2
+    },
+    {
+     "kind": "phrase",
+     "value": "할인쿠폰 지급",
+     "weight": 2
     }
    ],
    "severity": "medium",
@@ -3667,6 +3737,16 @@
    "kind": "structure",
    "value": "link",
    "weight": 2
+  },
+  {
+   "kind": "phrase",
+   "value": "someone else's card",
+   "weight": 3
+  },
+  {
+   "kind": "phrase",
+   "value": "support connecting",
+   "weight": 2
   }
  ],
  "severity": "high",
@@ -4018,6 +4098,21 @@
   {
    "kind": "structure",
    "value": "phone",
+   "weight": 2
+  },
+  {
+   "kind": "phrase",
+   "value": "earn daily income",
+   "weight": 2
+  },
+  {
+   "kind": "phrase",
+   "value": "part-time employee job",
+   "weight": 2
+  },
+  {
+   "kind": "phrase",
+   "value": "hourly salary of",
    "weight": 2
   }
  ],
